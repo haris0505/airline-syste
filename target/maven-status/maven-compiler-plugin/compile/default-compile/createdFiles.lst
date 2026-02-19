@@ -1,0 +1,14 @@
+com\example\baggage\formatter\PlainTextFormatter.class
+com\example\baggage\model\Subscription.class
+com\example\baggage\repository\SubscriptionRepository.class
+com\example\baggage\integrations\AirportIntegration.class
+com\example\baggage\enumeration\EventType.class
+com\example\baggage\formatter\JsonFormatter.class
+com\example\baggage\enumeration\SubscriptionPackage.class
+com\example\baggage\model\TrackingEvent.class
+com\example\baggage\service\SubscriptionService.class
+com\example\baggage\integrations\MockAirportIntegration.class
+com\example\baggage\repository\BaggageRepository.class
+com\example\baggage\service\BaggageService.class
+com\example\baggage\formatter\ReportFormatter.class
+com\example\baggage\model\Baggage.class
