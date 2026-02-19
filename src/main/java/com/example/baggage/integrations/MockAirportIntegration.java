@@ -47,7 +47,7 @@ public class MockAirportIntegration implements AirportIntegration {
     public String queryBaggageStatus(String airportCode, String baggageId,String format) {
 
         Subscription subscription=subscriptionService.getSubscription(airportCode);
-        subscription.incrementApiCalls();
+        subscriptionService.validateApiCall(airportCode);
 
         Baggage baggage =baggageService.findById(baggageId);
         EventType latestStatus =baggage.getLatestStatus();
